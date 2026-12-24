@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: MIT
+# Local C experiments only. Use the target tree's configuration for patches.
+BasedOnStyle: LLVM
+UseTab: Always
+IndentWidth: 8
+TabWidth: 8
+ContinuationIndentWidth: 8
+ColumnLimit: 80
+BreakBeforeBraces: Linux
+IndentCaseLabels: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+SortIncludes: Never
+SpaceAfterCStyleCast: false
+PointerAlignment: Right

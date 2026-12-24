@@ -1,0 +1,7 @@
+/repos/
+/Documentation/output/
+/HANDOFF.md
+/private/
+.DS_Store
+.env
+.env.*

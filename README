@@ -1,0 +1,40 @@
+Linux Kernel Lab
+================
+
+I learn how the Linux kernel works by tinkering with it. I start with a
+question, write a small program, trace what the kernel does and compare
+what I see with what I expected. When I change the kernel, I build and
+boot it in an isolated environment and test the change there.
+
+The aim is to follow a system call from a program into the kernel, then
+use the same approach to explore processes, memory, filesystems, devices
+and networking. The longer-term goal is to contribute changes I can
+explain, reproduce and defend in review.
+
+Where to start
+--------------
+
+  Documentation/learning/log.rst    Predictions, experiments and open questions
+  Documentation/research/index.rst  Investigations and their current evidence
+  Documentation/process/index.rst   How to evaluate, test and submit changes
+  Documentation/standards.rst       How to write code, tests and documentation
+
+Read the sources directly or install Sphinx and run 'make htmldocs'.
+Open Documentation/output/html/index.html to browse the result.
+
+This is a lab, not a kernel fork. Local experiments belong in experiments/
+by subsystem. Independent upstream checkouts stay under repos/ and are
+never committed here. I use AI for tutoring, research, implementation and
+review. The learning log distinguishes my explanations from assisted
+analysis and planned experiments from observations.
+
+Licensing
+---------
+
+Original code, including examples in notes, is MIT licensed (LICENSE).
+Original educational material is CC BY 4.0 (LICENSE-CONTENT). Credit
+Harshit Singh and Linux Kernel Lab, link to the license and source, and
+indicate changes. See https://creativecommons.org/licenses/by/4.0/.
+Kernel patches follow the applicable file licenses and the rules at
+https://docs.kernel.org/process/license-rules.html. Third-party material
+retains its original terms.
